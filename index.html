@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dota 2 | Каталог героев</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- 1. ШАПКА САЙТА (header) -->
+    <header class="main-header">
+        <div class="container">
+            <h1 class="site-title"> DOTA 2: ЛЕГЕНДЫ БИТВЫ </h1>
+            <h2 class="site-subtitle">Выбери своего героя — освой ульту, доминируй на линии и становись чемпионом!</h2>
+        </div>
+    </header>
+
+    <!-- 2. ОСНОВНОЙ БЛОК (main) -->
+    <main>
+        <div class="container">
+            <!-- Ряд из трёх карточек (display: inline-block) -->
+            <div class="cards-row">
+                
+                <!-- КАРТОЧКА 1 (стандартный стиль .card) -->
+                <div class="card">
+                    <div class="card-img">
+                        <img src="https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/pudge.png" alt="Pudge">
+                    </div>
+                    <h3 class="card-title"> PUDGE — МЯСНИК</h3>
+                    <p class="card-desc">Мастер крюка и свежего мяса. Заманивает врагов, разрывает их на части. Танк и инициатор, сеющий хаос.</p>
+                    <a href="https://www.dota2.com/hero/pudge" target="_blank" class="card-link">Подробнее о герое →</a>
+                </div>
+
+                <!-- КАРТОЧКА 2 (отличающийся стиль: .card.card-alt) -->
+                <div class="card card-alt">
+                    <div class="card-img">
+                        <img src="https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/invoker.png" alt="Invoker">
+                    </div>
+                    <h3 class="card-title"> INVOKER — КАРЛ</h3>
+                    <p class="card-desc">Величайший маг, сочетающий стихии. Десятки заклинаний, космический контроль и тонна урона. Игра на грани гениальности.</p>
+                    <a href="https://www.dota2.com/hero/invoker" target="_blank" class="card-link">Изучить комбинации →</a>
+                </div>
+
+                <!-- КАРТОЧКА 3 -->
+                <div class="card">
+                    <div class="card-img">
+                        <img src="https://cdn.akamai.steamstatic.com/apps/dota2/images/dota_react/heroes/phantom_assassin.png" alt="Phantom Assassin">
+                    </div>
+                    <h3 class="card-title"> PHANTOM ASSASSIN</h3>
+                    <p class="card-desc">Критические удары, уклонение и мгновенная ликвидация. Мортред испаряет врагов одним ударом. Выбор агрессивных керри.</p>
+                    <a href="https://www.dota2.com/hero/phantomassassin" target="_blank" class="card-link">Секреты критов →</a>
+                </div>
+            </div>
+
+            <!-- 3. БЛОК ХАРАКТЕРИСТИК (.info) список минимум 4 пункта -->
+            <div class="info-section">
+                <div class="info">
+                    <h3 class="info-heading"> КЛЮЧЕВЫЕ ХАРАКТЕРИСТИКИ ГЕРОЕВ DOTA 2</h3>
+                    <ul class="info-list">
+                        <li><strong> Атрибуты:</strong> Сила / Ловкость / Интеллект — определяют роль и стиль игры.</li>
+                        <li><strong> 4 способности + таланты:</strong> Уникальные умения на 10/15/20/25 уровнях.</li>
+                        <li><strong> Aghanim's Upgrade:</strong> Улучшает ульту или даёт новую способность.</li>
+                        <li><strong> Мета-позиции:</strong> Керри, Мидер, Оффлейн, Саппорт — гибкость в пике.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="highlight-wrapper">
+                <div class="highlight">
+                    <div class="highlight-icon">📖</div>
+                    <h3 class="highlight-title">ЛОР ДОТА: ТАЙНЫ ДРЕВНИХ</h3>
+                    <div class="highlight-text">
+                        <p> <strong>Ancient Apparition</strong> — Кальдр, древнее существо из ледяных миров, появился ещё до сотворения самих камней. Говорят, его ультимативная способность «Ледяная взрыв» способна заморозить саму душу, не оставляя шанса даже на регенерацию.</p>
+                        <p> Интересный факт: способность <strong>«Холодная нога»</strong> наносит урон каждое мгновение, и если герой не успевает выйти из зоны, он замерзает насмерть — идеальный контрпик против мобильных героев!</p>
+                        <p> Мир Dota 2 насчитывает более 120 уникальных персонажей, и у каждого есть глубокая история, связанная с Mad Moon, Радиантами и Дайрами.</p>
+                    </div>
+                    <div class="highlight-footer">
+                        <span class="highlight-tag">#Dota2Lore</span>
+                        <span class="highlight-tag">#AncientApparition</span>
+                        <span class="highlight-tag">#FrozenSoul</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- БОНУС: ЕЩЁ ОДИН НЕБОЛЬШОЙ ИНФОБЛОК (для атмосферы) -->
+            <div class="fun-fact">
+                <p>🎮 <strong>Знаете ли вы?</strong> Герой <strong>Invoker</strong> имеет 14 заклинаний, и для их активации нужно комбинировать три сферы: Quas, Wex, Exort. Самое редкое заклинание — «Сундук» (Alacrity) даёт максимальный урон автоатакам!</p>
+            </div>
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container">
+            <p>© 2025 Dota 2 Heroes Catalog — фан-проект для изучения лора и механик. Все права на изображения принадлежат Valve Corporation.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
